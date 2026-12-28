@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Новости — КГиК БГУ</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.png" type="image/png">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo-link">
+        <img src="images/logo.png" alt="Эмблема кафедры" class="logo-img">
+        <div class="logo-text">Кафедра геодезии<br>и космоаэрокартографии<span>ФГиГ БГУ</span></div>
+      </a>
+      <button class="burger" id="burger" aria-label="Меню">☰</button>
+      <nav class="nav" id="nav">
+        <a href="index.html">Главная</a>
+        <a href="history.html">История</a>
+        <a href="staff.html">Преподаватели</a>
+        <a href="education.html">Учёба</a>
+        <a href="news.html" class="active">Новости</a>
+        <a href="schedule.html">Расписание</a>
+        <a href="contacts.html">Контакты</a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Сменить тему">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <h1 class="page-title">Новости кафедры</h1>
+
+    <div class="content-block">
+      <h2>Telegram-канал</h2>
+      <p>Актуальные новости, объявления и события кафедры публикуются в открытом Telegram-канале:</p>
+      <p style="margin:1.2rem 0">
+        <a href="https://t.me/Kosmoaerocartography" target="_blank" rel="noopener" class="btn" style="background:var(--accent);color:#fff">Открыть канал @Kosmoaerocartography</a>
+      </p>
+    </div>
+
+    <div class="content-block tg-widget">
+      <!-- Официальный скрипт Telegram Widget (замените номер поста на актуальный) -->
+      <script async src="https://telegram.org/js/telegram-widget.js?22" data-telegram-post="Kosmoaerocartography/1" data-width="100%"></script>
+      <noscript>
+        <p><a href="https://t.me/Kosmoaerocartography" target="_blank" rel="noopener">Перейти в Telegram-канал @Kosmoaerocartography</a></p>
+      </noscript>
+      <p style="margin-top:1rem;color:var(--text-muted);font-size:0.9rem">
+        Если виджет не отображается, перейдите напрямую в канал по ссылке выше.
+      </p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <h4>Кафедра</h4>
+        <p>Кафедра геодезии и космоаэрокартографии</p>
+        <p>Факультет географии и геоинформатики БГУ</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p>ул. Ленинградская, 16, каб. 210, 206</p>
+        <p>+375 (17) 209-54-96 · 209-55-05</p>
+        <p><a href="mailto:tapaz@bsu.by">tapaz@bsu.by</a></p>
+      </div>
+      <div>
+        <h4>Мы в сети</h4>
+        <div class="social-links">
+          <a href="https://t.me/Kosmoaerocartography" target="_blank" rel="noopener">✈️</a>
+          <a href="https://www.instagram.com/geomatics_bsu/" target="_blank" rel="noopener">📷</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© КГиК ФГиГ БГУ · Сайт создан Тишко А.В.</div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
